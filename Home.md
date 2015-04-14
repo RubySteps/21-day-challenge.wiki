@@ -6,4 +6,4 @@ And don't forget to join us on [Gitter](https://gitter.im/RubySteps/21-day-chall
 
 ### Useful links
 
-* [Syncing a fork](https://help.github.com/articles/syncing-a-fork/) via @luisalima
+* [Syncing a fork](https://help.github.com/articles/syncing-a-fork/) via [@luisalima](https://github.com/RubySteps/21-day-challenge/pull/113)
