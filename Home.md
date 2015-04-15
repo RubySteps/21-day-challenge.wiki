@@ -9,6 +9,8 @@ Want to hang out with other adventurers on the *RubySteps 21-Day Challenge*? Joi
 3. Starting day 4, [[you must submit a well-formed pull request|Well-Formed-Pull-Requests]] every day for the rest of the challenge.
 4. If you miss a day, you can still participate, but you will be disqualified from entering [[*RubySteps Heroes' Hall*|Heroes-Hall]] for that adventure.
 
+[Dates and times for the current adventure](http://www.rubysteps.com/rst/)
+
 You can join us on as many adventures as you like!
 
 [[What happens when you successfully complete the challenge?|What-Happens-When-You-Successfully-Complete-The-Challenge]]
