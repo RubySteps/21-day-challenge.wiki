@@ -11,7 +11,7 @@ Want to hang out with other adventurers on the *RubySteps 21-Day Challenge*? Joi
 
 You can join us on as many adventures as you like!
 
-[[What happens when you successfully complete the challenge?|What-Happens-When-You-Successfully-Complete-The-Challenge]].
+[[What happens when you successfully complete the challenge?|What-Happens-When-You-Successfully-Complete-The-Challenge]]
 
 If you need some inspiration for something to work on, check out one of the many [[existing canned challenges|Canned-Challenges]].
 
