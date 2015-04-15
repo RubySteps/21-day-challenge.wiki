@@ -1,4 +1,4 @@
-# [Take the *RubySteps 21-Day Challenge*...](http://www.rubysteps.com)
+# [Take the *RubySteps 21-Day Challenge*...](http://www.rubysteps.com/#21-day-challenge)
 
 Want to hang out with other adventurers on the *RubySteps 21-Day Challenge*? Join us in gitter chat: [![Join the chat at https://gitter.im/RubySteps/21-day-challenge](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/RubySteps/21-day-challenge)
 
