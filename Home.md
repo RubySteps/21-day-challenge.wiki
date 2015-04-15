@@ -4,10 +4,12 @@ Want to hang out with other adventurers on the *RubySteps 21-Day Challenge*? Joi
 
 ## The Game
 
-1. You must warm up before participating in an adventure.
-2. You get a free pass through the end of day 3 - you can fix any mistake, for any reason.
-3. Starting day 4, you must submit a well-formed pull request every day for the rest of the challenge.
-4. Miss a day, and you're eliminated from that adventure. You can join in on the next one.
+1. [[You must warm up|Warm-Up]] before participating in an [[adventure|Adventures]].
+2. [[You get a free pass through|The-First-Three-Days-Are-Free]] the end of day 3 - you can fix any mistake, for any reason.
+3. Starting day 4, [[you must submit a well-formed pull request|Well-Formed-Pull-Requests]] every day for the rest of the challenge.
+4. If you miss a day, you can still participate, but you will be disqualified from entering [[*RubySteps Heroes' Hall*|Heroes-Hall]] for that adventure.
+
+You can join us on as many adventures as you like!
 
 ## Questions? Email me, or chat in Gitter
 
