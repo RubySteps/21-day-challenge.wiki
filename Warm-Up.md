@@ -14,8 +14,8 @@ You'll find the warmup area in the [1_warmup folder](https://github.com/RubyStep
 
 To successfully complete your warmup, you'll need to create a minimum of two directories, with a README.md for each one.
 
-`1_warmup/<your-github-username>/01/README.md`
-`1_warmup/<your-github-username>/02/README.md`
+* `1_warmup/<your-github-username>/01/README.md`
+* `1_warmup/<your-github-username>/02/README.md`
 
 `01` is your first warmup. `02` is your second warmup. Easy, right? :)
 
