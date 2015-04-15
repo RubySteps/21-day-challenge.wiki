@@ -11,6 +11,8 @@ Want to hang out with other adventurers on the *RubySteps 21-Day Challenge*? Joi
 
 You can join us on as many adventures as you like!
 
+If you need some inspiration for something to work on, check out one of the many [[existing canned challenges|Canned-Challenges]].
+
 ## Retrospectives
 
 At the end of each day, we'll conduct an optional, asynchronous retrospective. [You can view all of our retrospectives here](https://github.com/RubySteps/21-day-challenge/issues?q=label%3Aretrospective).
