@@ -1,5 +1,7 @@
 # Adventures
 
+[See the current adventure day and time in *RubySteps* Standard Time](http://www.rubysteps.com/rst/)
+
 An adventure is a group experience of playing the game for 21 days. A new adventure begins on the first Monday of each month. [Sign up for the next adventure](http://www.rubysteps.com/#21-day-challenge).
 
 [Each adventure has its own folder](https://github.com/RubySteps/21-day-challenge/tree/master/2_adventures), and you will have your personal folder inside of it, alongside other adventurers participating.
