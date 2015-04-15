@@ -15,7 +15,7 @@ If you ever have any questions, you can always [email @patmaddox](mailto:pat@rub
 
 We've got some awesome people hanging out in [gitter chat](https://gitter.im/RubySteps/21-day-challenge) which you can join for free. Come say hi!
 
-# [[Everything You Need to Know|Everything You Need to Know]]
+# [[Everything You Need to Know|Everything-You-Need-to-Know]]
 
 ## Tell your friends!
 
