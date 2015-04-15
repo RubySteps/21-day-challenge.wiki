@@ -11,6 +11,8 @@ Want to hang out with other adventurers on the *RubySteps 21-Day Challenge*? Joi
 
 You can join us on as many adventures as you like!
 
+[[What happens when you successfully complete the challenge?|What-Happens-When-You-Successfully-Complete-The-Challenge]].
+
 If you need some inspiration for something to work on, check out one of the many [[existing canned challenges|Canned-Challenges]].
 
 ## Retrospectives
@@ -22,8 +24,6 @@ At the end of each day, we'll conduct an optional, asynchronous retrospective. [
 If you ever have any questions, you can always [email @patmaddox](mailto:pat@rubysteps.com). Even better is to check out the examples from all the other people who have worked through the challenge. There's a whole community here of people [doing it and helping others do it](http://agilemanifesto.org) - all you have to do is follow our lead! :)
 
 We've got some awesome people hanging out in [gitter chat](https://gitter.im/RubySteps/21-day-challenge) which you can join for free. Come say hi!
-
-# [[Everything You Need to Know|Everything-You-Need-to-Know]]
 
 ## Tell your friends!
 

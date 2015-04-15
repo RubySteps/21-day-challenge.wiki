@@ -8,7 +8,7 @@ An adventure is a group experience of playing the game for 21 days. A new advent
 
 If you miss a day, that's fine... you will just not be eligible to join [[*RubySteps Heroes' Hall*|Heroes-Hall]]. You will still get all the awesome benefits of working through the challenge - you'll have a nice streak on GitHub, you'll have written some new code, and interacted with a bunch of new people.
 
-Successfully completing the challenge requires two things:
+[[Successfully completing the challenge|What-Happens-When-You-Successfully-Complete-The-Challenge]] requires two things:
 
 1. You must have a folder for each day of the challenge.
 2. You must submit a [[well-formed pull request|Well-Formed-Pull-Requests]] for each day of the challenge (challenge days are denoted by [[*RubySteps* Standard Time|RubySteps-Standard-Time]]
