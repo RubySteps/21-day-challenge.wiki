@@ -46,5 +46,5 @@ The games in this book use *ERGO™*. Rather than break the elements in to lists
 You can combine and change games. Here are some you might choose to play during the challenge:
 
 * [[Find Inspiration|Game:-Find-Inspiration]]
-* [[Code Without a Computer|Game\:-Code-Without-a-Computer]]
-* [[De-mystify Error Messages|Game\:De\-mystify-Error-Messages]]
+* [[Code Without a Computer|Game:-Code-Without-a-Computer]]
+* [[De-mystify Error Messages|Game:De\-mystify-Error-Messages]]
