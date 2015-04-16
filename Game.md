@@ -34,3 +34,17 @@ Mike Bonifer's *ERGO™* framework explains the four elements of game:
 Make a slight change to any of the elements, and you have a different game - which may produce radically different outcomes.
 
 You may find it helpful to think of *ERGO™* games as *design patterns you can play*.
+
+## Change the Game
+
+The games in this book use *ERGO™*. Rather than break the elements in to lists that make you think of each element independently, I have identified the key elements in **bold** throughout the text.
+
+**Play the games, and then change them. Treat each element as a variable, and make the games your own. Go, play!**
+
+## More games you can play
+
+You can combine and change games. Here are some you might choose to play during the challenge:
+
+* [[Find Inspiration|Game\:-Find-Inspiration]]
+* [[Code Without a Computer|Game\:-Code-Without-a-Computer]]
+* [[De-mystify Error Messages|Game\:De\-mystify-Error-Messages]]
