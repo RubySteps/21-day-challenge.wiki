@@ -1,6 +1,8 @@
-# Why Games?
-
 ### Exercepted from *[RubySteps: The Playbook](http://www.rubysteps.com)*
+
+---
+
+# Why Games?
 
 Because they're fun! Seriously. You don't *work* games, you *play* games. The more you play a game, the better you get at it. Simple as that.
 
