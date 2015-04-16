@@ -37,13 +37,21 @@ You may find it helpful to think of *ERGO™* games as *design patterns you can 
 
 ## Change the Game
 
-The games in this book use *ERGO™*. Rather than break the elements in to lists that make you think of each element independently, I have identified the key elements in **bold** throughout the text.
+The games in *[RubySteps: The Playbook](http://www.rubysteps.com) * use *ERGO™*. Rather than break the elements in to lists that make you think of each element independently, I have identified the key elements in **bold** throughout the text.
 
 **Play the games, and then change them. Treat each element as a variable, and make the games your own. Go, play!**
 
 ## More games you can play
 
-You can combine and change games. Here are some you might choose to play during the challenge:
+Three rules of game:
+
+1. There is always a game.
+2. Game is infinite.
+3. There are infinite games.
+
+As discussed, game produces infinite outcomes. Look through the [21-day-challenge code base](https://github.com/RubySteps/21-day-challenge) to see all the outcomes that have already happened.
+
+Change the game, and you get new outcomes. You can change the game by changing the *ERGO™* game structure, or by combining games. Find your game. If you want more games to play, here are some suggestions:
 
 * [[Find Inspiration|Game:-Find-Inspiration]]
 * [[Code Without a Computer|Game:-Code-Without-a-Computer]]
