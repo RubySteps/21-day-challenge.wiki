@@ -37,7 +37,7 @@ You may find it helpful to think of *ERGO™* games as *design patterns you can 
 
 ## Change the Game
 
-The games in *[RubySteps: The Playbook](http://www.rubysteps.com) * use *ERGO™*. Rather than break the elements in to lists that make you think of each element independently, I have identified the key elements in **bold** throughout the text.
+The games in *[RubySteps: The Playbook](http://www.rubysteps.com)* use *ERGO™*. Rather than break the elements in to lists that make you think of each element independently, I have identified the key elements in **bold** throughout the text.
 
 **Play the games, and then change them. Treat each element as a variable, and make the games your own. Go, play!**
 
