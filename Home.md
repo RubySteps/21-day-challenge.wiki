@@ -4,6 +4,8 @@ Want to hang out with other adventurers on the *RubySteps 21-Day Challenge*? Joi
 
 ## The Game
 
+The *RubySteps 21-Day Challenge* is a [[game|Game]]. Here's how it works:
+
 1. [[You must warm up|Warm-Up]] before participating in an [[adventure|Adventures]].
 2. [[You get a free pass through the end of day 3|The-First-Three-Days-Are-Free]] - you can fix any mistake, for any reason.
 3. Starting day 4, [[you must submit a well-formed pull request|Well-Formed-Pull-Requests]] every day for the rest of the challenge.
