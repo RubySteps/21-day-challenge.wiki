@@ -47,4 +47,4 @@ You can combine and change games. Here are some you might choose to play during 
 
 * [[Find Inspiration|Game:-Find-Inspiration]]
 * [[Code Without a Computer|Game:-Code-Without-a-Computer]]
-* [[De-mystify Error Messages|Game:De\-mystify-Error-Messages]]
+* [[De-mystify Error Messages|Game:-"De-mystify"-Error-Messages]]
