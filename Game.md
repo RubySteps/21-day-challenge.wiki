@@ -18,7 +18,7 @@ Games produce interesting, valuable, unexpected outcomes. Consider the game of [
 
 * In the 1960s, [Pelé single-handedly brought a brutal civil war to a halt](http://knowledgenuts.com/2014/10/14/pele-was-so-good-at-soccer-that-he-stopped-a-war/).
 * In 1986, [Diego Maradona received divine assistance](https://www.youtube.com/watch?v=-ccNkksrfls) in eliminating England from the World Cup (sorry to bring this up again, Brits).
-* In 2015, Pat Maddox used the game as an example in [his book](http://www.rubysteps.com), literally placing his name alongside two of the greatest players in history.
+* In 2015, [Pat Maddox used the game as an example in his book](http://www.rubysteps.com), literally placing his name alongside two of the greatest players in history.
 
 The beautiful game, with one simple objective, will produce incredible outcomes for as long as people continue to play. *Why?*
 
