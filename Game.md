@@ -49,7 +49,7 @@ Three rules of game:
 2. Game is infinite.
 3. There are infinite games.
 
-As discussed, game produces infinite outcomes. Look through the [21-day-challenge code base](https://github.com/RubySteps/21-day-challenge) to see all the outcomes that have already happened.
+As discussed, game produces infinite outcomes. Look through the [21-day-challenge code base](https://github.com/RubySteps/21-day-challenge) to see all the outcomes that have already happened, because of one simple game.
 
 Change the game, and you get new outcomes. You can change the game by changing the *ERGO™* game structure, or by combining games. Find your game. If you want more games to play, here are some suggestions:
 
