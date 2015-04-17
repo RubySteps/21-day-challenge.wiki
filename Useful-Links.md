@@ -7,3 +7,4 @@
 * pick individual commits into your branch with [git cherry-pick](http://git-scm.com/docs/git-cherry-pick)
 * [rewrite git history](http://git-scm.com/book/en/v2/Git-Tools-Rewriting-History)
 * [Rubular](http://rubular.com) regular expression awesomeness for Ruby
+* [Readme Driven Development](http://tom.preston-werner.com/2010/08/23/readme-driven-development.html) - an epiphany for me, and the reason why the daily minimum requirement is a README
