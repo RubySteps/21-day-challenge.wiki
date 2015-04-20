@@ -10,7 +10,7 @@ Does something look a little off to you? Is something completely wrong with the 
 
 ## Ask for feedback
 
-If you want feedback, let people know in your pull request! You can ask specific questions, or ask for general feedback... and you can get even better feedback if you comment on a particular line number.
+If you want feedback, let people know in your pull request! You can ask specific questions, or ask for general feedback... and you can get even better feedback if you [comment on a particular line number](https://help.github.com/articles/commenting-on-the-diff-of-a-pull-request/).
 
 If you're okay with people ripping your code apart, let them know! That's totally cool... we want to get you the kind of help that you want and need.
 
