@@ -1,0 +1,21 @@
+# Give and receive feedback
+
+We have two basic ways of getting better: we can enhance our strengths, and shore up our weaknesses.
+
+You may give unsolicited feedback on any pull request, as long as you **Turn Up the Good**.
+
+If you see something you like, say something! *Let people know what they did well so they can do more of it.* A simple way to do this is to lead with the phrase, "I like how you..."
+
+Does something look a little off to you? Is something completely wrong with the code? Does it violate every idiom and code sensibility that you hold dear? *Please bite your tongue.* Unless you see the person in question...
+
+## Ask for feedback
+
+If you want feedback, let people know in your pull request! You can ask specific questions, or ask for general feedback... and you can get even better feedback if you comment on a particular line number.
+
+If you're okay with people ripping your code apart, let them know in the pull request! That's totally cool... we want to get you the kind of help that you want and need.
+
+If you really, really want feedback, go ahead and use the "help wanted" label for your pull request. That will alert other adventurers that you have a specific question and that you would like help with it.
+
+## Remember
+
+By default, you may offer *strictly positive feedback* on any pull request. If an adventurer *explicitly requests feedback on a given pull request*, you may point out what you perceive as flaws or potential improvements *as long as they relate to the explicit request for feedback*. If you notice a different part of code that could be done differently... just remember that we all learn at a different pace :)

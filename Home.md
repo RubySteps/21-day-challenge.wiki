@@ -4,7 +4,17 @@ Want to hang out with other adventurers on the *RubySteps 21-Day Challenge*? Joi
 
 ## The Game
 
-The *RubySteps 21-Day Challenge* is a [[game|Game]]. Here's how it works:
+The *RubySteps 21-Day Challenge* is a [[game|Game]]. Each day of the challenge, you will:
+
+1. Create a directory for your work that day
+2. Create a README inside that directory
+3. Send a pull request
+
+That's it! :) Create a README every day for 21 consecutive days, and you [[successfully complete the challenge|What-Happens-When-You-Successfully-Complete-The-Challenge]].
+
+If you want to do more than create a README, feel free! But if all you have time and energy for on a given day is to create an empty README and send the pull request... that's totally cool! You will build momentum, and eventually you'll have a day where you work on something more interesting.
+
+## Challenge rules
 
 1. [[You must warm up|Warm-Up]] before participating in an [[adventure|Adventures]].
 2. [[You get a free pass through the end of day 3|The-First-Three-Days-Are-Free]] - you can fix any mistake, for any reason.
@@ -18,6 +28,10 @@ You can join us on as many adventures as you like!
 [[What happens when you successfully complete the challenge?|What-Happens-When-You-Successfully-Complete-The-Challenge]]
 
 If you need some inspiration for something to work on, check out one of the many [[existing canned challenges|Canned-Challenges]].
+
+## Giving and receiving feedback
+
+We all want to get better! Two things help us do that: practice, and feedback. The challenge is all about practice... and we can still benefit from feedback! Learn how to [[give and receive feedback|Give-And-Receive-Feedback]] as part of the challenge.
 
 ## Retrospectives
 
