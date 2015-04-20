@@ -6,7 +6,7 @@ You may give unsolicited feedback on any pull request, as long as you **Turn Up 
 
 If you see something you like, say something! *Let people know what they did well so they can do more of it.* A simple way to do this is to lead with the phrase, "I like how you..."
 
-Does something look a little off to you? Is something completely wrong with the code? Does it violate every idiom and code sensibility that you hold dear? *Please bite your tongue.* Unless you see the person in question...
+Does something look a little off to you? Is something completely wrong with the code? Does it violate every idiom and code sensibility that you hold dear? *Please bite your tongue.* Unless you see the person...
 
 ## Ask for feedback
 
