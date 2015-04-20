@@ -19,3 +19,8 @@ If you're feeling stuck, or you want to make sure you feedback, go ahead and use
 ## Remember
 
 By default, you may offer *strictly positive feedback* on any pull request. If an adventurer *explicitly requests feedback on a given pull request*, you may point out what you perceive as flaws or potential improvements *as long as they relate to the explicit request for feedback*. If you notice a different part of code that could be done differently... just remember that we all learn at a different pace :)
+
+We all share a goal of getting better at Ruby. The good news is, *we can get better simply by showing up and doing a little bit of work every day.* While some people value the chance to get better by having their flaws exposed, others will feel discouraged. This leads to the following two principles of feedback in the *RubySteps 21-Day Challenge*:
+
+1. Positive feedback is always welcome.
+2. Critical feedback is opt-in only, every time.
