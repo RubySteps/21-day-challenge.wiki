@@ -1,6 +1,6 @@
 # Give and receive feedback
 
-We have two basic ways of getting better: we can enhance our strengths, and shore up our weaknesses.
+We have two basic ways of getting better: we can enhance our strengths, and shore up our weaknesses. *RubySteps 21-Day Challenge* focuses primarily on enhancing our strengths.
 
 You may give unsolicited feedback on any pull request, as long as you **Turn Up the Good**.
 
