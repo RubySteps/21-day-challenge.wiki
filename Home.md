@@ -31,7 +31,7 @@ If you need some inspiration for something to work on, check out one of the many
 
 ## Giving and receiving feedback
 
-We all want to get better! Two things help us do that: practice, and feedback. The challenge is all about practice... and we can still benefit from feedback! Learn how to [[give and receive feedback|Give-And-Receive-Feedback]] as part of the challenge.
+We all want to get better! Two things help us do that: practice, and feedback. The challenge is all about practice... and we can still benefit from feedback! Learn how to [[give and receive feedback|Feedback]] as part of the challenge.
 
 ## Retrospectives
 
