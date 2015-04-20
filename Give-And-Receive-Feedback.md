@@ -12,7 +12,7 @@ Does something look a little off to you? Is something completely wrong with the 
 
 If you want feedback, let people know in your pull request! You can ask specific questions, or ask for general feedback... and you can get even better feedback if you comment on a particular line number.
 
-If you're okay with people ripping your code apart, let them know in the pull request! That's totally cool... we want to get you the kind of help that you want and need.
+If you're okay with people ripping your code apart, let them know! That's totally cool... we want to get you the kind of help that you want and need.
 
 If you're feeling stuck, or you want to make sure you feedback, go ahead and use the "help wanted" label for your pull request. You don't need to use it to receive feedback, but it will alert other adventurers that you have a specific question that you'd like help with.
 
