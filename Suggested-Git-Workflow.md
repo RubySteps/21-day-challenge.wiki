@@ -61,6 +61,16 @@ The proof is in the pull requests :) As long as you submit a [[well-formed pull 
 
 This is the simplest way I know of to create well-formed pull requests for this project, every time. I'm always looking for ways to improve, so if you know a better way then please let me know!
 
+## Do I have to pull the latest changes to master before creating my branch?
+
+Nope! It's generally a good idea, but not required... and definitely not in this project.
+
+In fact, being "up to date" is mostly theoretical. If you update your master and create a new branch, and I merge new work in to master, you're already out of date!
+
+On a truly collaborative project, where you're modifying the same files as others, it's helpful to update your master so you can minimize the chance of merge conflicts, and address any conflicts early on.
+
+In this project, where you only modify your own files, you shouldn't ever have any merge conflicts (unless you create them for yourself, by modifying the same file from two different branches).
+
 ## What if I do new work after submitting the pull request
 
 If you've followed the workflow and pushed your branch with a `git push -u`, then you can simply `git push` after that and the pull request will get updated with the new commits.
