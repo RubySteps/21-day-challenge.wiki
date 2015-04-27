@@ -33,12 +33,11 @@ If you like, you may give the warmup folders descriptive names. All that matters
 * `one`
 * `pat_01`
 
-You may complete both warmups in a single pull request, if you like.
+**You must send each warmup in a separate [[pull request|Well-Formed-Pull-Requests]].** Following the [[suggested git workflow|Suggested-Git-Workflow]] will make things easier on you.
 
 ## Example pull requests:
 
 * [Pat's first warmup](https://github.com/RubySteps/21-day-challenge/pull/2)
 * [Pat's second warmup](https://github.com/RubySteps/21-day-challenge/pull/3)
-* [kotp does both warmups in one pull request](https://github.com/RubySteps/21-day-challenge/pull/5)
 
 Once your pull request has been accepted, you're all warmed up and ready to [[join us on our next adventure|Adventures]]...
