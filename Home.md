@@ -14,6 +14,8 @@ That's it! :) Create a README every day for 21 consecutive days, and you [[succe
 
 If you want to do more than create a README, feel free! But if all you have time and energy for on a given day is to create an empty README and send the pull request... that's totally cool! You will build momentum, and eventually you'll have a day where you work on something more interesting.
 
+Of course, you are more than welcome to work on [[long-running projects|Long-Running-Projects]].
+
 ## Challenge rules
 
 1. [[You must warm up|Warm-Up]] before participating in an [[adventure|Adventures]].

@@ -100,7 +100,7 @@ Your day02 branch won't include the day01 work, because it's branched off of mas
 
 ## What if the work I do today *does* depend on yesterday's work?
 
-It's a little trickier, but not much. You have two options:
+It's a little trickier, but not much. You have three options:
 
 ### Option 1. Create today's branch off of yesterday's branch
 
@@ -134,3 +134,7 @@ Checking out the day01 branch gets you access to your day01 work - even if it ha
 At this point, git will not be tracking your 02 directory. You can create a new branch off of master. commit your work, and push.
 
 The day01 branch will contain only the 01 directory, and the day02 branch will contain only the 02 directory. Convenient, huh?
+
+### Option 3. Keep your project in a different repository
+
+See the information on [[long-running projects|Long-Running-Projects]] for how to do this.
