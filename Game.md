@@ -1,4 +1,4 @@
-### Exercepted from *[RubySteps: The Playbook](http://www.rubysteps.com)*
+### Exercepted from *[RubySteps: The Playbook](http://www.rubysteps.com/playbook/)*
 
 ---
 
@@ -18,7 +18,7 @@ Games produce interesting, valuable, unexpected outcomes. Consider the game of [
 
 * In the 1960s, [Pelé single-handedly brought a brutal civil war to a halt](http://knowledgenuts.com/2014/10/14/pele-was-so-good-at-soccer-that-he-stopped-a-war/).
 * In 1986, [Diego Maradona received divine assistance](https://www.youtube.com/watch?v=-ccNkksrfls) in eliminating England from the World Cup (sorry to bring this up again, Brits).
-* In 2015, [Pat Maddox used the game as an example in his book](http://www.rubysteps.com), literally placing his name alongside two of the greatest players in history.
+* In 2015, [Pat Maddox used the game as an example in his book](http://www.rubysteps.com/playbook/), literally placing his name alongside two of the greatest players in history.
 
 The beautiful game, with one simple objective, will produce incredible outcomes for as long as people continue to play. *Why?*
 
@@ -37,7 +37,7 @@ You may find it helpful to think of *ERGO™* games as *design patterns you can 
 
 ## Change the Game
 
-The games in *[RubySteps: The Playbook](http://www.rubysteps.com)* use *ERGO™*. Rather than break the elements in to lists that make you think of each element independently, I have identified the key elements in **bold** throughout the text.
+The games in *[RubySteps: The Playbook](http://www.rubysteps.com/playbook/)* use *ERGO™*. Rather than break the elements in to lists that make you think of each element independently, I have identified the key elements in **bold** throughout the text.
 
 **Play the games, and then change them. Treat each element as a variable, and make the games your own. Go, play!**
 
