@@ -53,6 +53,6 @@ As discussed, game produces infinite outcomes. Look through the [21-day-challeng
 
 Change the game, and you get new outcomes. You can change the game by changing the *ERGO™* game structure, or by combining games. Find your game. If you want more games to play, here are some suggestions:
 
-* [[Find Inspiration|Game:-Find-Inspiration]]
-* [[Code Without a Computer|Game:-Code-Without-a-Computer]]
-* [[De-mystify Error Messages|Game:-De-mystify-Error-Messages]]
+### [[Game: Find Inspiration|Game:-Find-Inspiration]]
+### [[Game: Code Without a Computer|Game:-Code-Without-a-Computer]]
+### [[Game: De-mystify Error Messages|Game:-De-mystify-Error-Messages]]
