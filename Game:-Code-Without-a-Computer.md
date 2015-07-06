@@ -1,4 +1,4 @@
-### Exercepted from *[RubySteps: The Playbook](http://www.rubysteps.com)*
+### Exercepted from *[RubySteps: The Playbook](http://www.rubysteps.com/playbook/)*
 
 ---
 
