@@ -9,3 +9,5 @@ A well-formed pull request...
 5. is a fast-forward of master - in other words, has only unique commits and doesn't end in a merge (ideally, no merges...)
 
 For minimal headaches when submitting pull requests, follow the [[suggested git workflow|Suggested-Git-Workflow]].
+
+[Here's how you submit a pull request via GitHub](https://help.github.com/articles/creating-a-pull-request/).

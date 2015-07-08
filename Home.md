@@ -6,9 +6,9 @@ Want to hang out with other adventurers on the *RubySteps 21-Day Challenge*? Joi
 
 The *RubySteps 21-Day Challenge* is a [[game|Game]]. Each day of the challenge, you will:
 
-1. Create a directory for your work that day
-2. Create a README inside that directory
-3. Send a pull request
+1. Create a directory for your work that day.
+2. Create a README inside that directory.
+3. Send a [[pull request|Well-Formed-Pull-Requests]].
 
 That's it! :) Create a README every day for 21 consecutive days, and you [[successfully complete the challenge|What-Happens-When-You-Successfully-Complete-The-Challenge]].
 

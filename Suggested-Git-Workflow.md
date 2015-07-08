@@ -1,10 +1,11 @@
 # Suggested git workflow
 
-git allows for many different workflows... here's the one that I use, and that should give you the minimum of trouble when creating pull requests and keeping your code up to date. It consists of three main activities:
+git allows for many different workflows... here's the one that I use, and that should give you the minimum of trouble when creating pull requests and keeping your code up to date. It consists of four main activities:
 
 1. [Fork a repo](https://help.github.com/articles/fork-a-repo/)
 2. [Sync a fork](https://help.github.com/articles/syncing-a-fork/)
 3. [Use topic branches](http://git-scm.com/book/en/v2/Git-Branching-Branching-Workflows#Topic-Branches)
+4. [Send a pull request](https://help.github.com/articles/creating-a-pull-request/)
 
 Reading those links will give you the background you need. GitHub has [excellent documentation](https://help.github.com) for all things git and GitHub. Read it!
 
